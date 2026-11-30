@@ -1,0 +1,6 @@
+{
+  "device": "ESP32",
+  "version": "2.0.0",
+  "firmware_url": "https://github.com/USERNAME/esp32-secure-ota/releases/download/v2.0.0/firmware_v2_signed.bin",
+  "security_version": 2
+}
